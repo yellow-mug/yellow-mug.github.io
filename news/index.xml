@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>News on YellowMug</title>
+    <link>https://yellow-mug.com/news.html</link>
+    <description>Recent content in News on YellowMug</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Mon, 25 Jan 2021 18:48:34 +0900</lastBuildDate><atom:link href="https://yellow-mug.com/news/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>マリンの所属するBananaMuffinが根津のアキチノキチに参加</title>
+      <link>https://yellow-mug.com/news/2021-03-09.html</link>
+      <pubDate>Tue, 09 Mar 2021 15:07:32 +0000</pubDate>
+      
+      <guid>https://yellow-mug.com/news/2021-03-09.html</guid>
+      <description>YellowMugのマリンの所属するBananaMuffinが、根津にて開催されるアキチノキチにCafe BananaMuffinとして参加す</description>
+    </item>
+    
+    <item>
+      <title>展示のお知らせ：銀座GallerySIACCA『UNDER 20』</title>
+      <link>https://yellow-mug.com/news/2021-02-18.html</link>
+      <pubDate>Thu, 18 Feb 2021 13:10:29 +0000</pubDate>
+      
+      <guid>https://yellow-mug.com/news/2021-02-18.html</guid>
+      <description>みなさんこんにちは！お知らせです！ 銀座のギャラリーSIACCAにて、大学の課題で作成した&amp;quot;Goodbye Our Yellow Brick&amp;quot;</description>
+    </item>
+    
+  </channel>
+</rss>

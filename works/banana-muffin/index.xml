@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>YellowMug ✖︎ BananaMuffin on YellowMug</title>
+    <link>https://yellow-mug.com/works/banana-muffin.html</link>
+    <description>Recent content in YellowMug ✖︎ BananaMuffin on YellowMug</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Wed, 10 Mar 2021 00:48:34 +0900</lastBuildDate><atom:link href="https://yellow-mug.com/works/banana-muffin/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Day2：</title>
+      <link>https://yellow-mug.com/works/banana-muffin/2021-03-11.html</link>
+      <pubDate>Tue, 09 Mar 2021 15:07:32 +0000</pubDate>
+      
+      <guid>https://yellow-mug.com/works/banana-muffin/2021-03-11.html</guid>
+      <description>YellowMugのマリンの所属するBananaMuffinが、根津にて開催されるアキチノキチにCafe BananaMuffinとして参加。</description>
+    </item>
+    
+    <item>
+      <title>Day3：</title>
+      <link>https://yellow-mug.com/works/banana-muffin/2021-03-12.html</link>
+      <pubDate>Tue, 09 Mar 2021 15:07:32 +0000</pubDate>
+      
+      <guid>https://yellow-mug.com/works/banana-muffin/2021-03-12.html</guid>
+      <description>YellowMugのマリンの所属するBananaMuffinが、根津にて開催されるアキチノキチにCafe BananaMuffinとして参加。</description>
+    </item>
+    
+  </channel>
+</rss>

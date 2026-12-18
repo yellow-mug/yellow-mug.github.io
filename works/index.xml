@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Works on YellowMug</title>
+    <link>https://yellow-mug.com/works.html</link>
+    <description>Recent content in Works on YellowMug</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Mon, 25 Jan 2021 18:48:34 +0900</lastBuildDate><atom:link href="https://yellow-mug.com/works/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🧱Goodbye Our Yellow Brick</title>
+      <link>https://yellow-mug.com/works/yellow-brick.html</link>
+      <pubDate>Sat, 16 Jan 2021 03:27:06 +0000</pubDate>
+      
+      <guid>https://yellow-mug.com/works/yellow-brick.html</guid>
+      <description>大学の課題で”Goodbye Yellow Brick Road” (Elton John)のミュージックビデオを作成しました。大学内で拾ってきたものを使用し、自由な表現方法で制</description>
+    </item>
+    
+    <item>
+      <title>I Can&#39;t Believe</title>
+      <link>https://yellow-mug.com/works/icantbelieve.html</link>
+      <pubDate>Sat, 14 Nov 2020 03:27:06 +0000</pubDate>
+      
+      <guid>https://yellow-mug.com/works/icantbelieve.html</guid>
+      <description>大学の課題で毎日石と向き合いながらひたすら描き続けました。とにかく大きな作品を作りたい！と思い、様々な方法で制作に挑みました。 こんなに大きな</description>
+    </item>
+    
+  </channel>
+</rss>

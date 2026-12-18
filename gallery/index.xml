@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Gallery on YellowMug</title>
+    <link>https://yellow-mug.com/gallery.html</link>
+    <description>Recent content in Gallery on YellowMug</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>ja</language>
+    <lastBuildDate>Mon, 25 Jan 2021 18:48:21 +0900</lastBuildDate><atom:link href="https://yellow-mug.com/gallery/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>渋谷スクランブル交差点</title>
+      <link>https://yellow-mug.com/gallery/shibuya.html</link>
+      <pubDate>Tue, 09 Mar 2021 03:27:06 +0000</pubDate>
+      
+      <guid>https://yellow-mug.com/gallery/shibuya.html</guid>
+      <description>ヨシキの中高の友人、上海蟹に所属する田中禎浩さんをカメラマンに朝から夜にかけて渋谷のスクランブル交差点を駆け巡り、撮影を行いました。 Cameraman 田中禎</description>
+    </item>
+    
+    <item>
+      <title>代々木公園</title>
+      <link>https://yellow-mug.com/gallery/yoyogipark.html</link>
+      <pubDate>Tue, 23 Feb 2021 03:27:06 +0000</pubDate>
+      
+      <guid>https://yellow-mug.com/gallery/yoyogipark.html</guid>
+      <description>40個のYellowMugと一緒に代々木公園で撮影を行いました。 Cameraman 田村義希 Location 代々木公園 Yoyogi Park - Japan Camera FUJIFILM X-T3 Lens Viltrox 85mmF1.8</description>
+    </item>
+    
+  </channel>
+</rss>
